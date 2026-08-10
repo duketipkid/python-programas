@@ -9,5 +9,9 @@ for i in lista:
 print(lista)
 
 lista.extend([100,200,300,400])
-print(len(lista))
-print(lista.count(2))
+print(lista)
+print(lista.pop())
+print(lista)
+lista.reverse()
+print(lista)
+lista.reverse()
