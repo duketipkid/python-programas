@@ -95,3 +95,9 @@
 # lista1.extend([100,200])
 # print(lista1)
 # print(lista2)
+
+lista1 = [1,2,3]
+lista2 = [3,4,5]
+print(lista1 + lista2)
+print(lista1)
+print(lista2)
